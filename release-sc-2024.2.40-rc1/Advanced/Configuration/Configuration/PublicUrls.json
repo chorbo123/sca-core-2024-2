@@ -1,0 +1,18 @@
+{
+    "type": "object",
+    "properties": {
+        "overview.publicUrls": {
+            "group": "myAccountApp",
+            "subtab": "overview",
+            "title": "Public URLs",
+            "description": "Add URLs paths to be public when using Password Protected Site or with a My Account Website",
+            "docRef": "section_0926024004",
+            "type": "array",
+            "items": {
+                "type": "string",
+                "title": "URL"
+            },
+            "default": []
+        }
+    }
+}
